@@ -24,7 +24,7 @@ Click a card to open the project.
   <img src="./countsfor.svg" width="100%" alt="CountsFor: a curriculum explorer for Carnegie Mellon University in Qatar. Search any course, see what it counts for, plan your semester." />
 </a>
 
-- **SanadHealth:** an AI clinical scribe. First place at the McKinsey AI Hackathon in Doha.
+<img src="./sanadhealth.svg" width="100%" alt="SanadHealth: an AI clinical scribe that listens to the consultation, then writes the doctor's note, assigns the diagnostic code and books the follow up. First place at the BlackQuantum AI Hackathon in Doha." />
 
 ## Teaching
 
