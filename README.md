@@ -34,4 +34,4 @@ Click a card to open the project.
 
 ## Contact
 
-Computer Science at Carnegie Mellon University in Qatar, Class of 2028. Write to me at hjendara@andrew.cmu.edu.
+Computer Science at Carnegie Mellon University in Qatar, Class of 2028. Write to me at YOUR-EMAIL.
