@@ -1,32 +1,37 @@
-<img src="./banner.svg" width="100%" alt="Hind Jendara. How does a mind change its mind? I study how wrong mental models form and get repaired, and build AI that can diagnose them. CMU-Q CS '28, Doha." />
+<img src="./banner.svg" width="100%" alt="Hind Jendara. Right answer. But does it understand? I study intelligence, reasoning and learning, in AI systems and in people: how to tell real understanding from correct output. CMU-Q CS '28, Doha." />
 
 > The purpose of an assignment is the struggle to reach the answer, not the answer.
 
-I'm Hind. I have spent six years teaching, and the part that still fascinates me is the instant a student's wrong idea gives way to a right one. I study that instant, and I build tools that make the reasoning behind an answer visible.
+I'm Hind. I want to understand intelligence, reasoning and learning, in AI systems and in people. The question I keep coming back to: how can we tell whether a system, or a human, really understands something, and is not only producing correct outputs?
 
-### What am I trying to understand?
+## Research
 
-Why students get things wrong, not only that they did. Automated graders can tell you a test failed. They cannot tell you what the student believes.
+A correct answer can hide a wrong mental model, and a wrong answer can show exactly what someone believes. My research looks for what sits behind the answer.
+
+**Diagnosing misconceptions.** Automated graders can tell you a test failed. They cannot tell you what the student believes. This system compares a student's explanation with what their program actually does, finds the contradiction, and asks a question to pin down the misconception.
 
 <img src="./research.svg" width="100%" alt="A wrong answer, diagnosed. Beyond Error Detection compares a student's explanation with their program's execution trace, finds the contradiction, and asks a Socratic question to diagnose the misconception." />
 
-### What have I built along the way?
+**RoBee.** A neuro-symbolic pipeline in which a dialogue agent turns people's stories of reaching big goals into trajectory, recipe and causal graphs, then plans over them. Research at QCRI.
+
+<img src="./robee.svg" width="100%" alt="RoBee: from stories to plans. A dialogue agent turns personal stories into trajectory, recipe and causal graphs, then plans over them." />
+
+## Projects
 
 Click a card to open the project.
 
 <a href="https://countsfor.qatar.cmu.edu">
-  <img src="./countsfor.svg" width="100%" alt="CountsFor: a curriculum explorer for Carnegie Mellon University in Qatar. Search a course to see what it counts for, or a requirement bucket to see which courses count, then plan your semester." />
+  <img src="./countsfor.svg" width="100%" alt="CountsFor: a curriculum explorer for Carnegie Mellon University in Qatar. Search any course, see what it counts for, plan your semester." />
 </a>
 
-- **RoBee:** a neuro-symbolic pipeline that turns people's stories of reaching big goals into causal graphs. Research at QCRI.
 - **SanadHealth:** an AI clinical scribe. First place at the McKinsey AI Hackathon in Doha.
 
-### Where do I teach?
+## Teaching
 
 - SAT instructor for six years, about 50 students a year.
 - Teaching assistant for 11-785 Introduction to Deep Learning at CMU.
 - College application mentor for high school students in Morocco.
 
-### Where can you find me?
+## Contact
 
 Computer Science at Carnegie Mellon University in Qatar, Class of 2028. Write to me at YOUR-EMAIL.
